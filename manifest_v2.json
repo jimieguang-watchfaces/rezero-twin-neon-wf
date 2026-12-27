@@ -1,0 +1,48 @@
+{
+  "item": {
+    "id": "979826221110",
+    "restype": "watchface",
+    "name": "Re:Zero 双子霓虹",
+    "description": "专为小米手环 10 Pro（336×480）打造的《从零开始的异世界生活》蕾姆 / 拉姆双子霓虹赛车仪表风格免费同人表盘。采用 AMOLED 纯黑视觉无边框设计，左右两侧对称搭载动态弧形液柱仪表（左侧青蓝液柱随实时步数增长，右侧玫红液柱随实时心率变化），搭配 Orbitron 赛博撞色数字与无心率 -- 占位显示。",
+    "preview": [
+      "media/preview-01.png",
+      "media/preview-02.png",
+      "media/preview-03-ip.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "HlameMastar",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "name": "github-logo",
+      "url": "https://github.com/jimieguang-watchfaces/rezero-twin-neon-wf"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/TwinNeon.face",
+      "versionCode": 100,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首个正式版本发布，适配小米手环 10 Pro，支持左右动态弧形液柱（步数/心率）与纯黑 AMOLED 显示。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "i18n": {
+      "en": {
+        "name": "Re:Zero Twin Neon",
+        "description": "Free fan-made Rem & Ram Twin Neon watchface for Xiaomi Smart Band 10 Pro (336x480), featuring AMOLED pure-black design and dual curved liquid arc gauges for steps and heart rate."
+      }
+    }
+  }
+}
