@@ -18,20 +18,15 @@
       }
     ]
   },
-  "links": [
-    {
-      "name": "github-logo",
-      "url": "https://github.com/jimieguang-watchfaces/rezero-twin-neon-wf"
-    }
-  ],
+  "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1.0.0",
+      "version": "1",
       "file_name": "downloads/TwinNeon.face",
-      "versionCode": 100,
+      "versionCode": 1,
       "updatelogs": [
         {
-          "version": "1.0.0",
+          "version": "1",
           "content": "首个正式版本发布，适配小米手环 10 Pro，支持左右动态弧形液柱（步数/心率）与纯黑 AMOLED 显示。"
         }
       ]
