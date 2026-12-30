@@ -1,16 +1,16 @@
 {
   "item": {
     "id": "979826221110",
-    "restype": "watchface",
     "name": "Re:Zero 双子霓虹",
-    "description": "专为小米手环 10 Pro（336×480）打造的《从零开始的异世界生活》蕾姆 / 拉姆双子霓虹赛车仪表风格免费同人表盘。采用 AMOLED 纯黑视觉无边框设计，左右两侧对称搭载动态弧形液柱仪表（左侧青蓝液柱随实时步数增长，右侧玫红液柱随实时心率变化），搭配 Orbitron 赛博撞色数字与无心率 -- 占位显示。",
+    "restype": "watchface",
+    "description": "小米手环 10 Pro 同人表盘。蕾姆与拉姆的霓虹双轨仪表。左侧青蓝刻度对应 0–10000 步，右侧玫红刻度对应心率 40–180 次/分，另有日期、星期和电量。",
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
     "preview": [
       "media/preview-01.png",
       "media/preview-02.png",
       "media/preview-03-ip.png"
     ],
-    "icon": "media/icon.png",
-    "cover": "media/cover.webp",
     "author": [
       {
         "name": "HlameMastar",
@@ -21,13 +21,13 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1",
+      "version": "2",
+      "versionCode": 2,
       "file_name": "downloads/TwinNeon.face",
-      "versionCode": 1,
       "updatelogs": [
         {
-          "version": "1",
-          "content": "首个正式版本发布，适配小米手环 10 Pro，支持左右动态弧形液柱（步数/心率）与纯黑 AMOLED 显示。"
+          "version": "2",
+          "content": "修复表盘安装包内部版本号未写入导致 AstroBox 持续误报「可更新」的问题，并同步刷新设备选盘缩略图（已装旧版请先卸载或开启强制安装）。"
         }
       ]
     }
@@ -36,7 +36,7 @@
     "i18n": {
       "en": {
         "name": "Re:Zero Twin Neon",
-        "description": "Free fan-made Rem & Ram Twin Neon watchface for Xiaomi Smart Band 10 Pro (336x480), featuring AMOLED pure-black design and dual curved liquid arc gauges for steps and heart rate."
+        "description": "Fan-made watchface for Xiaomi Smart Band 10 Pro. The left gauge shows 0–10,000 steps, the right 40–180 BPM. Date, weekday and battery are also shown."
       }
     }
   }
